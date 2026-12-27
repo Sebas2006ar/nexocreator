@@ -1,9 +1,0 @@
-{
-  "name": "nexocreator",
-  "version": "1.0.0",
-  "type": "module",
-  "dependencies": {
-    "mercadopago": "^2.0.15",
-    "@supabase/supabase-js": "^2.45.0"
-  }
-}
